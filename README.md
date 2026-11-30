@@ -1,3 +1,4 @@
+it reset all my progress n I lost motivation and im lazy 
 
 <div align="center">
   
