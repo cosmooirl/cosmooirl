@@ -5,7 +5,6 @@
 
   ![Visitors](https://api.visitorbadge.io/api/visitors?path=cosmooirl&label=unreal&labelColor=%23f1ffb2&countColor=%23f1ffb2&style=flat-square)
 
- [dni](https://cosmothepastryswissroll.straw.page)
  
   <img width="680" height="548" alt="Untitled52_20261130062942" src="https://github.com/user-attachments/assets/2ffd3be3-62c6-4e0d-a34b-4ce0f6f7394c" />
 
