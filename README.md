@@ -18,4 +18,4 @@
  
 
 
- [SKINTRADE](https://cosmosskintrades.straw.page)
+ [skin-trade-info](https://cosmosskintrades.straw.page)
